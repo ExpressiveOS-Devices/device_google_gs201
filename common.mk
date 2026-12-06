@@ -369,15 +369,6 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayProductGs201 \
     FrameworkResOverlayVendorGs201 \
     GazeOverlay \
-    GlanceableHubConfigOverlay \
-    GlanceableHubSettingsConfigOverlay \
-    GlanceableHubSettingsConfigOverlay2022 \
-    GlanceableHubSysuiConfigOverlay \
-    GoogleConfigOverlay \
-    GooglePermissionControllerSafetyCenterOverlay \
-    PixelConfigOverlay2019 \
-    PixelConfigOverlay2021 \
-    PixelConfigOverlayCommon \
     PixelConnectivityOverlay2023_midyear \
     PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
@@ -388,6 +379,19 @@ PRODUCT_PACKAGES += \
     TeleServiceOverlayProductGs201 \
     TeleServiceOverlayVendorGs201 \
     TelephonyProviderOverlayProductGs201
+
+ifeq ($(WITH_GMS),true)
+PRODUCT_PACKAGES += \
+    GlanceableHubConfigOverlay \
+    GlanceableHubSettingsConfigOverlay \
+    GlanceableHubSettingsConfigOverlay2022 \
+    GlanceableHubSysuiConfigOverlay \
+    GoogleConfigOverlay \
+    GooglePermissionControllerSafetyCenterOverlay \
+    PixelConfigOverlay2019 \
+    PixelConfigOverlay2021 \
+    PixelConfigOverlayCommon
+endif
 
 ifneq ($(TARGET_IS_TABLET),true)
 PRODUCT_PACKAGES += \
