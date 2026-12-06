@@ -11,6 +11,8 @@ add_service(twoshay, twoshay_notification_service)
 binder_call(twoshay, platform_app)
 binder_call(twoshay, stats_service_server)
 
+set_prop(twoshay, vendor_twoshay_prop)
+
 binder_use(twoshay)
 
 init_daemon_domain(twoshay)
