@@ -370,7 +370,6 @@ PRODUCT_PACKAGES += \
     FrameworkResOverlayVendorGs201 \
     GazeOverlay \
     PixelConnectivityOverlay2023_midyear \
-    PixelNfcOverlayCommon \
     PixelTetheringOverlay2021 \
     SettingsGoogleOverlayProductGs201 \
     SettingsProviderOverlayProductGs201 \
